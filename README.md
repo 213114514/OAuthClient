@@ -10,14 +10,13 @@
 
 # Table of Contents
 
-1. [Links](#links)
-2. [Overview](#overview)
+1. [Overview](#overview)
    1. [Obtaining OAuth Token](#obtaining-the-oauth-token)
    2. [Maintaining OAuth Token Lifecycle](#maintaining-oauth-token-lifecycle)
-3. [Example Usage](#example-usage)
-4. [Dependencies](#dependencies)
-5. [Differences from Original Project](#differences)
-6. [License](#license)
+2. [Example Usage](#example-usage)
+3. [Dependencies](#dependencies)
+4. [Differences from Original Project](#differences-from-original-project)
+5. [License](#license)
 
 ## Overview
 

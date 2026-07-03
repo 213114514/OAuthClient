@@ -10,14 +10,13 @@
 
 # 目录
 
-1. [链接](#links)
-2. [概述](#overview)
-   1. [获取 OAuth Token](#obtaining-the-oauth-token)
-   2. [维护 OAuth Token 生命周期](#maintaining-oauth-token-lifecycle)
-3. [示例用法](#example-usage)
-4. [依赖项](#dependencies)
-5. [与原项目的差异](#differences)
-6. [许可证](#license)
+1. [概述](#概述)
+   1. [获取 OAuth Token](#获取-oauth-token)
+   2. [维护 OAuth Token 生命周期](#维护-oauth-token-生命周期)
+2. [示例用法](#示例用法)
+3. [依赖项](#依赖项)
+4. [与原项目的差异](#与原项目的差异)
+5. [许可证](#许可证)
 
 ## 概述
 
